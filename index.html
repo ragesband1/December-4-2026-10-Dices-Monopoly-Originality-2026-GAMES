@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Dices Monopoly Originality 2026 GAMES</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background-color: #05050d;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .font-orbitron {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* Ambient Animated Grid Background */
+        .cyber-bg {
+            background: linear-gradient(180deg, rgba(5, 5, 13, 0.92), rgba(10, 10, 26, 0.95)),
+                        radial-gradient(circle at 50% 20%, rgba(255, 0, 128, 0.15), transparent 60%);
+        }
+
+        .grid-overlay {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(0, 243, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+        }
+
+        /* Mandatory Requirement: 2 SECONDS EASE HOVER GLOW ANIMATION */
+        .neon-card {
+            transition: all 2s ease;
+            box-shadow: 0 0 10px rgba(0, 243, 255, 0.2), inset 0 0 15px rgba(0, 243, 255, 0.05);
+            border: 2px solid rgba(0, 243, 255, 0.4);
+            background: rgba(13, 17, 38, 0.75);
+            backdrop-filter: blur(10px);
+        }
+
+        .neon-card:hover {
+            transition: all 2s ease;
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 0 35px rgba(0, 243, 255, 0.9), 0 0 60px rgba(255, 0, 128, 0.6), inset 0 0 25px rgba(0, 243, 255, 0.4);
+            border-color: #00f3ff;
+        }
+
+        /* Hover Neon Button with 2 seconds ease transition */
+        .neon-btn {
+            transition: all 2s ease;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid #00f3ff;
+            box-shadow: 0 0 10px rgba(0, 243, 255, 0.4);
+        }
+
+        .neon-btn:hover {
+            transition: all 2s ease;
+            box-shadow: 0 0 30px #00f3ff, 0 0 50px #ff0080;
+            border-color: #ff0080;
+            background-color: #ff0080;
+            color: #ffffff;
+            text-shadow: 0 0 8px #ffffff;
+        }
+
+        .neon-btn-purple {
+            border-color: #b000ff;
+            box-shadow: 0 0 10px rgba(176, 0, 255, 0.4);
+        }
+
+        .neon-btn-purple:hover {
+            transition: all 2s ease;
+            box-shadow: 0 0 30px #b000ff, 0 0 50px #00f3ff;
+            border-color: #00f3ff;
+            background-color: #b000ff;
+        }
+
+        /* 3D VR Mode Environment Perspective */
+        .vr-mode-active #card-container {
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+
+        .vr-mode-active .neon-card {
+            transform: rotateY(15deg) rotateX(10deg) translateZ(20px);
+            transition: all 0.8s ease-out;
+        }
+
+        .vr-mode-active .neon-card:hover {
+            transform: rotateY(0deg) rotateX(0deg) translateZ(80px) scale(1.05);
+            transition: all 2s ease;
+        }
+
+        /* Pulse Glitch Title Effect */
+        .neon-title {
+            text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 40px #ff0080;
+            animation: neonPulse 3s infinite alternate;
+        }
+
+        @keyframes neonPulse {
+            0% { text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 40px #ff0080; }
+            50% { text-shadow: 0 0 15px #ff0080, 0 0 30px #ff0080, 0 0 60px #00f3ff; }
+            100% { text-shadow: 0 0 12px #00ff66, 0 0 25px #00ff66, 0 0 50px #b000ff; }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #05050d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00f3ff;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="cyber-bg min-h-screen flex flex-col justify-between relative grid-overlay text-gray-100">
+
+    <!-- TOP CONTROL BAR -->
+    <header class="w-full bg-slate-950/80 backdrop-blur-md border-b border-cyan-500/30 p-4 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <!-- Branding Header -->
+            <div class="flex items-center space-x-3">
+                <i class="fa-solid fa-dice-d20 text-3xl text-cyan-400 animate-spin" style="animation-duration: 10s;"></i>
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-pink-500 to-purple-500 neon-title uppercase">
+                        10 Dices Monopoly Originality 2026 GAMES
+                    </h1>
+                    <p class="text-xs text-cyan-300/70 tracking-wider">CYBERPUNK MULTIVERSE GAMING PORTAL</p>
+                </div>
+            </div>
+
+            <!-- Interactive Control Buttons -->
+            <div class="flex flex-wrap items-center gap-3">
+                <!-- Sound Effects & Music Toggle -->
+                <button id="bgm-toggle-btn" onclick="toggleAudio()" class="neon-btn px-4 py-2 rounded-lg bg-slate-900/90 text-cyan-400 text-sm font-bold flex items-center space-x-2">
+                    <i id="bgm-icon" class="fa-solid fa-volume-xmark"></i>
+                    <span id="bgm-text">AUDIO: OFF</span>
+                </button>
+
+                <!-- VR Mode Toggle Button -->
+                <button id="vr-toggle-btn" onclick="toggleVRMode()" class="neon-btn neon-btn-purple px-4 py-2 rounded-lg bg-slate-900/90 text-purple-300 text-sm font-bold flex items-center space-x-2">
+                    <i class="fa-solid fa-vr-cardboard text-lg"></i>
+                    <span id="vr-text">VR MODE: OFF</span>
+                </button>
+
+                <!-- Voice Selection Profile -->
+                <div class="flex items-center bg-slate-900/90 border border-cyan-500/40 rounded-lg px-3 py-1.5 text-xs text-cyan-300">
+                    <i class="fa-solid fa-robot mr-2 text-pink-500"></i>
+                    <select id="voice-select" class="bg-transparent text-cyan-200 focus:outline-none cursor-pointer">
+                        <option value="0">AI Voice Profile 1 (Narrator)</option>
+                        <option value="1">AI Voice Profile 2 (Commander)</option>
+                        <option value="2">AI Voice Profile 3 (Cyber Assistant)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN BODY CONTENT -->
+    <main class="max-w-7xl mx-auto w-full px-4 py-8 flex-grow">
+        
+        <!-- Welcome Hero Banner -->
+        <div class="mb-10 text-center relative">
+            <span class="px-4 py-1 rounded-full text-xs font-semibold bg-pink-500/20 text-pink-400 border border-pink-500/40 uppercase tracking-widest inline-block mb-3">
+                <i class="fa-solid fa-bolt mr-1"></i> Interactive Game Selector Table
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-wide">
+                SELECT A MONOPOLY REALM TO LAUNCH
+            </h2>
+            <p class="text-sm sm:text-base text-gray-400 mt-2 max-w-2xl mx-auto">
+                Hover over the cards to experience the 2-second ease neon glow. Click any card to trigger AI Voice Narration and immediately open the game frame viewer!
+            </p>
+        </div>
+
+        <!-- FLEXBOX / GRID NEON TABLE CARDS -->
+        <div id="card-container" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            
+            <!-- LINK CARD 1 -->
+            <div onclick="launchGame(0)" onmouseenter="playHoverSound()" class="neon-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer group relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-cyan-500/20 text-cyan-300 text-xs px-3 py-1 rounded-bl-lg font-bold border-l border-b border-cyan-400/50">
+                    REALM 01
+                </div>
+                <div>
+                    <div class="w-14 h-14 rounded-xl bg-cyan-950/80 border border-cyan-400/60 flex items-center justify-center text-cyan-400 mb-5 group-hover:scale-110 transition-transform duration-500">
+                        <i class="fa-solid fa-rocket text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-cyan-300 mb-2 group-hover:text-white transition-colors duration-300">
+                        RE-Monopoly: The Curse in Spaceship Down to Earth
+                    </h3>
+                    <p class="text-sm text-gray-400 line-clamp-3 mb-6">
+                        Embark on a sci-fi horror space survival monopoly mission. Roll 10 dice and survive space anomalies back down to planet Earth!
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                    <span class="text-xs text-pink-400 font-mono"><i class="fa-solid fa-play mr-1"></i> CLICK TO PLAY</span>
+                    <button class="neon-btn px-4 py-2 rounded-lg bg-cyan-950 text-cyan-300 font-bold text-xs uppercase tracking-wider">
+                        Launch Game <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- LINK CARD 2 -->
+            <div onclick="launchGame(1)" onmouseenter="playHoverSound()" class="neon-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer group relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-pink-500/20 text-pink-300 text-xs px-3 py-1 rounded-bl-lg font-bold border-l border-b border-pink-400/50">
+                    REALM 02
+                </div>
+                <div>
+                    <div class="w-14 h-14 rounded-xl bg-pink-950/80 border border-pink-400/60 flex items-center justify-center text-pink-400 mb-5 group-hover:scale-110 transition-transform duration-500">
+                        <i class="fa-solid fa-microchip text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-pink-300 mb-2 group-hover:text-white transition-colors duration-300">
+                        RE-Monopoly: Spaceship Down to Earth (Claude Edition)
+                    </h3>
+                    <p class="text-sm text-gray-400 line-clamp-3 mb-6">
+                        Specialized Claude AI augmented gameplay edition featuring enhanced strategy rulesets, custom tactical events, and dynamic board states.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                    <span class="text-xs text-cyan-400 font-mono"><i class="fa-solid fa-play mr-1"></i> CLICK TO PLAY</span>
+                    <button class="neon-btn neon-btn-purple px-4 py-2 rounded-lg bg-purple-950 text-purple-300 font-bold text-xs uppercase tracking-wider">
+                        Launch Game <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- LINK CARD 3 -->
+            <div onclick="launchGame(2)" onmouseenter="playHoverSound()" class="neon-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer group relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-purple-500/20 text-purple-300 text-xs px-3 py-1 rounded-bl-lg font-bold border-l border-b border-purple-400/50">
+                    REALM 03
+                </div>
+                <div>
+                    <div class="w-14 h-14 rounded-xl bg-purple-950/80 border border-purple-400/60 flex items-center justify-center text-purple-400 mb-5 group-hover:scale-110 transition-transform duration-500">
+                        <i class="fa-solid fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-purple-300 mb-2 group-hover:text-white transition-colors duration-300">
+                        Resident Evil: Spaceship - 10 Player Monopoly
+                    </h3>
+                    <p class="text-sm text-gray-400 line-clamp-3 mb-6">
+                        Massive multiplayer 10-player edition! High stakes, 10 dice mechanic, biohazard spaceship survival, and ultimate strategic domination.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between">
+                    <span class="text-xs text-pink-400 font-mono"><i class="fa-solid fa-play mr-1"></i> CLICK TO PLAY</span>
+                    <button class="neon-btn px-4 py-2 rounded-lg bg-emerald-950 text-emerald-300 border-emerald-400 font-bold text-xs uppercase tracking-wider">
+                        Launch Game <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- TABULAR SUMMARY DATA INTERACTIVE TABLE -->
+        <div class="bg-slate-900/60 border border-cyan-500/30 rounded-2xl p-6 backdrop-blur-md mb-12 shadow-2xl">
+            <h3 class="text-lg font-bold text-cyan-400 mb-4 flex items-center">
+                <i class="fa-solid fa-table-list mr-2"></i> GAME REALMS DIRECTORY TABLE
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-cyan-500/30 text-xs text-cyan-300 uppercase font-orbitron tracking-wider">
+                            <th class="py-3 px-4">Game Title</th>
+                            <th class="py-3 px-4">Edition / Type</th>
+                            <th class="py-3 px-4">Direct Link</th>
+                            <th class="py-3 px-4 text-center">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800 text-sm">
+                        <!-- Table Row 1 -->
+                        <tr class="hover:bg-cyan-950/30 transition-colors">
+                            <td class="py-3 px-4 font-semibold text-white">RE-Monopoly: Spaceship Down to Earth</td>
+                            <td class="py-3 px-4 text-gray-400"><span class="bg-cyan-500/10 text-cyan-400 px-2 py-0.5 rounded border border-cyan-500/30 text-xs">Standard Original</span></td>
+                            <td class="py-3 px-4 text-xs font-mono text-cyan-400 truncate max-w-xs">agesband1.github.io/.../Down-to-Earth/</td>
+                            <td class="py-3 px-4 text-center">
+                                <button onclick="launchGame(0)" class="neon-btn px-3 py-1 rounded text-xs font-bold text-cyan-300 bg-slate-900">OPEN</button>
+                            </td>
+                        </tr>
+                        <!-- Table Row 2 -->
+                        <tr class="hover:bg-pink-950/30 transition-colors">
+                            <td class="py-3 px-4 font-semibold text-white">RE-Monopoly: Spaceship (Claude Edition)</td>
+                            <td class="py-3 px-4 text-gray-400"><span class="bg-pink-500/10 text-pink-400 px-2 py-0.5 rounded border border-pink-500/30 text-xs">Claude AI Tactical</span></td>
+                            <td class="py-3 px-4 text-xs font-mono text-pink-400 truncate max-w-xs">agesband1.github.io/.../Claude/</td>
+                            <td class="py-3 px-4 text-center">
+                                <button onclick="launchGame(1)" class="neon-btn neon-btn-purple px-3 py-1 rounded text-xs font-bold text-purple-300 bg-slate-900">OPEN</button>
+                            </td>
+                        </tr>
+                        <!-- Table Row 3 -->
+                        <tr class="hover:bg-purple-950/30 transition-colors">
+                            <td class="py-3 px-4 font-semibold text-white">Resident Evil: 10 Player Monopoly</td>
+                            <td class="py-3 px-4 text-gray-400"><span class="bg-purple-500/10 text-purple-400 px-2 py-0.5 rounded border border-purple-500/30 text-xs">10-Player Multiplayer</span></td>
+                            <td class="py-3 px-4 text-xs font-mono text-purple-400 truncate max-w-xs">agesband1.github.io/.../10-Player-Monopoly/</td>
+                            <td class="py-3 px-4 text-center">
+                                <button onclick="launchGame(2)" class="neon-btn px-3 py-1 rounded text-xs font-bold text-emerald-300 bg-slate-900">OPEN</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-cyan-500/30 py-4 text-center text-xs text-gray-500">
+        <p>© 2026 10 Dices Monopoly Originality GAMES. All rights reserved. Interactive Cyberpunk Web Portal.</p>
+    </footer>
+
+    <!-- INTERACTIVE GAME VIEWERS / IFRAME MODAL -->
+    <div id="game-modal" class="fixed inset-0 bg-black/90 backdrop-blur-lg z-50 hidden flex-col transition-opacity duration-300">
+        <!-- Modal Top Bar -->
+        <div class="bg-slate-950 border-b border-cyan-500/40 p-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <span class="w-3 h-3 rounded-full bg-red-500 inline-block animate-ping"></span>
+                <h3 id="modal-title" class="font-bold text-cyan-300 text-sm sm:text-base font-orbitron truncate max-w-md">
+                    Game Loading...
+                </h3>
+            </div>
+            <div class="flex items-center space-x-3">
+                <a id="external-link-btn" href="#" target="_blank" class="neon-btn px-3 py-1 rounded text-xs font-bold text-cyan-300 bg-slate-900 flex items-center">
+                    <i class="fa-solid fa-up-right-from-square mr-1.5"></i> Open in New Tab
+                </a>
+                <button onclick="closeGameModal()" class="text-gray-400 hover:text-white text-xl px-2">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Embedded Game Frame -->
+        <div class="flex-grow w-full h-full relative bg-black">
+            <iframe id="game-iframe" src="" class="w-full h-full border-0" allow="fullscreen; autoplay; VR"></iframe>
+        </div>
+    </div>
+
+    <!-- SOUND EFFECTS & SCRIPT LOGIC -->
+    <script>
+        // Links Data Array
+        const gamesData = [
+            {
+                title: "RE-Monopoly: The Curse in Spaceship Down to Earth",
+                url: "https://ragesband1.github.io/December-4-2026-RE-Monopoly-The-Curse-in-Spaceship-Down-to-Earth/",
+                speechText: "Opening RE Monopoly: The Curse in Spaceship Down to Earth."
+            },
+            {
+                title: "RE-Monopoly: The Curse in Spaceship Down to Earth (Claude Edition)",
+                url: "https://ragesband1.github.io/December-4-2026-RE-Monopoly-The-Curse-in-Spaceship-Down-to-Earth-Claude/",
+                speechText: "Launching RE Monopoly: Spaceship Down to Earth, Claude Edition."
+            },
+            {
+                title: "Resident Evil: The Curse in Spaceship - 10 Player Monopoly",
+                url: "https://ragesband1.github.io/December-4-2026-Resident-Evil-The-Curse-in-Spaceship---10-Player-Monopoly/",
+                speechText: "Initiating Resident Evil: Spaceship 10 Player Monopoly."
+            }
+        ];
+
+        // Web Audio API Synthesizer (No external audio files needed)
+        let audioCtx = null;
+        let isAudioOn = false;
+        let bgmOscillator = null;
+        let bgmGain = null;
+
+        function initAudio() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+        }
+
+        // Hover Laser Sound Synth
+        function playHoverSound() {
+            if (!isAudioOn) return;
+            initAudio();
+            try {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(800, audioCtx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(400, audioCtx.currentTime + 0.08);
+                gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+                gain.gain.linearRampToValueAtTime(0.01, audioCtx.currentTime + 0.08);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.08);
+            } catch(e) {}
+        }
+
+        // Click Synth Effect
+        function playClickSound() {
+            if (!isAudioOn) return;
+            initAudio();
+            try {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(1200, audioCtx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(200, audioCtx.currentTime + 0.15);
+                gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+                gain.gain.linearRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.15);
+            } catch(e) {}
+        }
+
+        // Toggle Ambient Background Music
+        function toggleAudio() {
+            initAudio();
+            isAudioOn = !isAudioOn;
+            const btnText = document.getElementById('bgm-text');
+            const btnIcon = document.getElementById('bgm-icon');
+
+            if (isAudioOn) {
+                btnText.textContent = "AUDIO: ON";
+                btnIcon.className = "fa-solid fa-volume-high text-pink-400";
+                startAmbientBGM();
+                playClickSound();
+            } else {
+                btnText.textContent = "AUDIO: OFF";
+                btnIcon.className = "fa-solid fa-volume-xmark";
+                stopAmbientBGM();
+            }
+        }
+
+        function startAmbientBGM() {
+            try {
+                bgmOscillator = audioCtx.createOscillator();
+                bgmGain = audioCtx.createGain();
+                bgmOscillator.type = 'sawtooth';
+                bgmOscillator.frequency.setValueAtTime(110, audioCtx.currentTime); // A2 Note synth
+                bgmGain.gain.setValueAtTime(0.015, audioCtx.currentTime);
+                bgmOscillator.connect(bgmGain);
+                bgmGain.connect(audioCtx.destination);
+                bgmOscillator.start();
+            } catch(e) {}
+        }
+
+        function stopAmbientBGM() {
+            if (bgmOscillator) {
+                try {
+                    bgmOscillator.stop();
+                    bgmOscillator.disconnect();
+                } catch(e) {}
+            }
+        }
+
+        // Web Speech API - AI Voice Narration
+        function speakTitle(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel(); // Stop prior speech
+                const utterance = new SpeechSynthesisUtterance(text);
+                const voices = window.speechSynthesis.getVoices();
+                const voiceSelect = document.getElementById('voice-select').value;
+
+                if (voices.length > 0) {
+                    // Pick different voices based on selection
+                    const selectedIdx = parseInt(voiceSelect) % voices.length;
+                    utterance.voice = voices[selectedIdx] || voices[0];
+                }
+                utterance.pitch = 0.9;
+                utterance.rate = 1.0;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        // VR Mode Toggle Functionality
+        let isVRActive = false;
+        function toggleVRMode() {
+            playClickSound();
+            isVRActive = !isVRActive;
+            const vrBtnText = document.getElementById('vr-text');
+            
+            if (isVRActive) {
+                document.body.classList.add('vr-mode-active');
+                vrBtnText.textContent = "VR MODE: ACTIVE";
+                speakTitle("VR Environment Enabled");
+            } else {
+                document.body.classList.remove('vr-mode-active');
+                vrBtnText.textContent = "VR MODE: OFF";
+                speakTitle("VR Environment Disabled");
+            }
+        }
+
+        // Launch Game Function (Modal & Speech)
+        function launchGame(index) {
+            playClickSound();
+            const game = gamesData[index];
+            
+            // AI Voice Speaks the Game Title
+            speakTitle(game.speechText);
+
+            // Display Modal Viewer
+            const modal = document.getElementById('game-modal');
+            const iframe = document.getElementById('game-iframe');
+            const modalTitle = document.getElementById('modal-title');
+            const externalLinkBtn = document.getElementById('external-link-btn');
+
+            modalTitle.textContent = game.title;
+            iframe.src = game.url;
+            externalLinkBtn.href = game.url;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeGameModal() {
+            playClickSound();
+            const modal = document.getElementById('game-modal');
+            const iframe = document.getElementById('game-iframe');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            iframe.src = "";
+            window.speechSynthesis.cancel();
+        }
+
+        // Initialize Web Speech Voices Preload
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = () => {
+                window.speechSynthesis.getVoices();
+            };
+        }
+    </script>
+</body>
+</html>
